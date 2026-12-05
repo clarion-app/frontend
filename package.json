@@ -20,6 +20,7 @@
     "@clarion-app/life-log-frontend": "file:../life-log-frontend",
     "@clarion-app/lists-frontend": "file:../lists-frontend",
     "@clarion-app/llm-client-frontend": "file:../llm-client-frontend",
+    "@clarion-app/plaid-integration-frontend": "file:../plaid-integration/plaid-integration-frontend",
     "@clarion-app/reader-frontend": "file:../reader/reader-frontend",
     "@clarion-app/rss-torrents-frontend": "file:../rss-torrents/rss-torrents-frontend",
     "@clarion-app/telegram-integration-frontend": "file:../telegram-integration/telegram-integration-frontend",
